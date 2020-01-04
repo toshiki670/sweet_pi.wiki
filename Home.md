@@ -1,3 +1,3 @@
-## Guided sweet_pi
+## Guided SweetPi
 
 * [[Getting Started]] -
